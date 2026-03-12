@@ -1,0 +1,13 @@
+[project]
+name = "movierecommender"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "kagglehub>=0.3.13",
+    "python-dotenv>=1.1.1",
+    "rapidfuzz>=3.14.3",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.50.0",
+]
